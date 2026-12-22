@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Leptos-0.8-EF3939" alt="Leptos 0.8" />
   <img src="https://img.shields.io/badge/Typst-0.13-239DAD" alt="Typst 0.13" />
   <img src="https://img.shields.io/badge/Tauri-2.8-FFC131?logo=tauri&logoColor=black" alt="Tauri 2.8" />
-  <img src="https://img.shields.io/badge/License-MIT-3DA639" alt="MIT License" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3DA639" alt="MIT License" /></a>
 </p>
 
 <p align="center">
@@ -371,7 +371,11 @@ user-visible changes in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-Released under the MIT License.
+Typst Studio is released under the [MIT License](LICENSE).
+
+Third-party libraries, fonts and icons retain their own licenses. See
+[third-party notices](THIRD_PARTY_NOTICES.txt) for the bundled fonts, icons,
+styles and selected libraries.
 
 ## Acknowledgments
 

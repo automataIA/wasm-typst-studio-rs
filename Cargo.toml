@@ -2,7 +2,10 @@
 name = "wasm-typst-studio-rs"
 version = "0.2.0"
 edition = "2021"
-authors = ["dio"]
+description = "Browser-based Typst editor built with Rust and WebAssembly"
+authors = ["carcall (automataIA)"]
+license = "MIT"
+repository = "https://github.com/automataIA/wasm-typst-studio-rs"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 

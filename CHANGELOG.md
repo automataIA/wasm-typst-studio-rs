@@ -6,6 +6,12 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 > Tauri desktop-integration history lives in [CHANGELOG_TAURI.md](CHANGELOG_TAURI.md).
 
+## [Unreleased]
+
+### Fixed
+- Added the missing [MIT license](LICENSE) and aligned the Rust and npm package
+  metadata. Web and desktop builds now include the license and third-party notices.
+
 ## [0.2.0] - 2026-06-13
 
 ### 2026-06-13 — Branding & docs
